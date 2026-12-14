@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+.cache/
+coverage/
+
+# Playwright and recordings
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+recordings/tmp/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+
+# Claude Code: keep project skills, drop machine-local settings
+.claude/settings.local.json
+
+# Logs and temp files
+*.log
+npm-debug.log*
+*.tmp
+*.swp
+*~
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
